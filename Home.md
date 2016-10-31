@@ -1,3 +1,28 @@
-#声明
-在此操作手册发布前，必博项目团队花了大量的时间、精力来确保整篇操作手册的准确性。但是，此手册中所包含的信息不代表必博的承诺。并且任何个人或者集体在未告知必博的情况下不得擅自对手册进行更改。该手册不能保证不存在任何错误，如果您在浏览时发现问题，请以邮件的形式告知我们。该手册中任何有关必博平台相关数据库的信息，都是经过上海必博人力资源服务有限公司的许可，以及相关未公开的协议予以呈现。该手册中的任何内容，在未经许可下不得以任何方式及任何形式进行传播。该项目中可能会包含一些有关第三方网站的一些内容，产品和服务。必博不对由第三方网站提供的内容和服务造成的后果承担任何责任。如果您选择购买由第三方网站提供的产品，则购买关系只存在您与第三方网站之间，并且需要承担相关的责任。同时对于下列情况必博也不承担相关的责任：第三方产品或者服务的质量；任何于与第三方网站签署的有关产品和服务的责任与义务的协议；任何来自第三方网站的伤害及损失；由于使用任何公开资源或者软件而造成的伤害及损失。手册有涉及公司、人名、及数据的信息均为虚构。
+#Disclaimer
+_Every reasonable effort has been made to ensure the accuracy of all information at
+time of publication. However, information contained within does not represent a
+commitment on the part of BIPO Service and is subject to change without
+prior notice. If you find any problems in the documentation, please report them to us
+in writing. This document is not warranted to be error-free. The software, which
+includes information contained in any databases, described in this document is
+furnished under a license agreement or non disclosure agreement and may be used
+or copied only in accordance with the terms of the agreement. It is against the law to
+copy the software except as specifically allowed in the license or non disclosure
+agreement. No part of this manual may be reproduced or transmitted in any form or
+by any means, electronic or mechanical, including photocopying and recording, for
+any purpose without the express written permission of BIPO Service.
+The Programs may provide links to Web sites and access to content, products and
+services from third parties. BIPO Service is not responsible for the availability
+of, or any content provided on, third-party Web sites. You bear all risks associated
+with the use of such content. If you choose to purchase any products or services from
+a third party, the relationship is directly between you and the third party. BIPO Service is not responsible for: (a) the quality of third-party products or services;
+or (b) fulfilling any of the terms of the agreement with the third party, including delivery
+of products or services and warranty obligations related to purchased products or
+services. BIPO Service is not responsible for any loss or damage of any sort
+that you may incur from dealing with any third party.
+BIPO Service takes no responsibility for its use or distribution of any open
+source or shareware software or documentation and disclaims any and all liability or
+damages resulting from use of said software or documentation.
+Companies, names, and data used in the examples herein are fictitious unless
+otherwise noted._
 
